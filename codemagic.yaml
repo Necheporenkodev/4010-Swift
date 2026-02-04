@@ -4,16 +4,16 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m1
     integrations:
-      app_store_connect: borovetsproj #назва ключа з код меджека, щось схоже на нейм апки
+      app_store_connect: necheporenkoproj #назва ключа з код меджека, щось схоже на нейм апки
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.borovetsproj.app #тут бандл
+        bundle_identifier: com.necheporenkoproj.app #тут бандл
       vars:
-        BUNDLE_ID: "com.borovetsproj.app" #тут бандл
-        XCODE_WORKSPACE: "EggyRushTime.xcworkspace" # <-- Put the name of your Xcode workspace here
-        XCODE_SCHEME: "EggyRushTime" # <-- Put the name of your Xcode scheme here
-        APP_STORE_APPLE_ID: 6758338161 #тут ід додатка в стор
+        BUNDLE_ID: "com.necheporenkoproj.app" #тут бандл
+        XCODE_WORKSPACE: "JoyfulDayo.xcworkspace" # <-- Put the name of your Xcode workspace here
+        XCODE_SCHEME: "JoyfulDayo" # <-- Put the name of your Xcode scheme here
+        APP_STORE_APPLE_ID: 6758334923 #тут ід додатка в стор
       xcode: latest
       cocoapods: default
     scripts:
